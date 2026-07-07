@@ -1,0 +1,10 @@
+{
+  "name": "biz-english-app",
+  "private": true,
+  "version": "0.1.0",
+  "description": "商务英语学习App - 静态PWA,无需构建,直接用静态服务器运行",
+  "scripts": {
+    "dev": "python3 -m http.server 8080",
+    "serve": "npx serve ."
+  }
+}

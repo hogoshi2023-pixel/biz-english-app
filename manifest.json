@@ -1,0 +1,9 @@
+{
+  "name": "职场英语 · 商务英语练习",
+  "short_name": "职场英语",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F5F6F7",
+  "theme_color": "#1E3A5F",
+  "icons": []
+}
